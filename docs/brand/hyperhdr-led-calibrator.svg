@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">HyperHDR LED Calibrator</title>
+  <desc>A camera aperture framed by red, green, and blue calibration marks.</desc>
+  <rect x="4" y="4" width="152" height="152" rx="34" fill="#111b2b" stroke="#53637a" stroke-width="3"/>
+  <rect x="31" y="45" width="98" height="70" rx="16" fill="none" stroke="#e2ecf9" stroke-width="6"/>
+  <path d="M48 45l9-11h19m8 0h19l9 11" fill="none" stroke="#e2ecf9" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <path d="M80 61a19 19 0 0 1 16.5 28.5" fill="none" stroke="#ff7786" stroke-linecap="round" stroke-width="7"/>
+  <path d="M96.5 89.5a19 19 0 0 1-33 0" fill="none" stroke="#76e6a3" stroke-linecap="round" stroke-width="7"/>
+  <path d="M63.5 89.5A19 19 0 0 1 80 61" fill="none" stroke="#74bcff" stroke-linecap="round" stroke-width="7"/>
+  <circle cx="80" cy="80" r="6" fill="#f1f6ff"/>
+  <path d="M61 127h38" stroke="#53637a" stroke-linecap="round" stroke-width="4"/>
+</svg>
