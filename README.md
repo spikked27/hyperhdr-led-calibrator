@@ -1,5 +1,9 @@
 # HyperHDR LED Calibrator
 
+<img src="docs/brand/hyperhdr-led-calibrator.svg" alt="HyperHDR LED Calibrator logo" width="96">
+
+[Calibration workflow](#calibration-workflow) · [Accuracy notes](#accuracy-notes) · [Build and tests](#build-and-tests)
+
 Android app for guided camera-based matching of HyperHDR bias-light colors to a TV/display.
 
 ## Beta 0.1 goals
